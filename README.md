@@ -6,7 +6,8 @@ powershell
 mimo
 
 # 直接指定
-mimo --agent armor \n
+mimo --agent armor
+
 mimo run --agent armor "你的任务"
 
 # 设为默认 agent
